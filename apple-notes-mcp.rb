@@ -1,7 +1,7 @@
 class AppleNotesMcp < Formula
   desc "MCP server for Apple Notes"
   homepage "https://github.com/TheInkedEngineer/apple-notes-mcp"
-  version "1.0.2"
+  version "1.0.0"
   license "MIT"
 
   url "https://github.com/TheInkedEngineer/apple-notes-mcp/releases/download/#{version}/apple-notes-mcp_darwin_arm64.tar.gz"
